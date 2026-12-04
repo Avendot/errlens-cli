@@ -17,6 +17,11 @@ Understand Python errors directly in your terminal.
 
 </div>
 
+
+<div align="center">
+  <img src="./demo.gif" width="100%" alt="ErrLens terminal demonstration">
+</div>
+
 ---
 
 ## About
