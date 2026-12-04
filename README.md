@@ -1,3 +1,9 @@
+
+<div align="center">
+  <img src="./logo.png" width="140" alt="ErrLens logo">
+</div>
+
+
 # ErrLens
 
 [🇷🇺 Русский](README.md) · [🇬🇧 English](README.en.md)
