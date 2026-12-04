@@ -1,8 +1,28 @@
+
+<div align="center">
+
+<img src="./logo.png" width="140" alt="ErrLens logo">
+
 # ErrLens
 
-[🇷🇺 Русский](https://github.com/ErrLens/errlens-cli/blob/main/README.md) · [🇬🇧 English](https://github.com/ErrLens/errlens-cli/blob/main/README.en.md)
+**Understand errors. Keep building.**
 
-[PyPI](https://pypi.org/project/errlens-cli/) · [GitHub](https://github.com/ErrLens/errlens-cli) · [MIT License](https://github.com/ErrLens/errlens-cli/blob/main/LICENSE)
+Understand Python errors directly in your terminal.
+
+[![PyPI](https://img.shields.io/pypi/v/errlens-cli?style=flat-square&color=00b98b)](https://pypi.org/project/errlens-cli/)
+![Python](https://img.shields.io/badge/Python-3.11%2B-00b98b?style=flat-square)
+[![License](https://img.shields.io/badge/License-MIT-00b98b?style=flat-square)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-00b98b?style=flat-square)
+
+[Русский](README.md) · [English](README.en.md)
+
+</div>
+
+---
+
+## About
+
+
 
 ErrLens is a local, open-source CLI that adds readable Russian or English explanations to recognized Python errors. It helps developers understand tracebacks without copying them to an external service. Explanations are rule-based and work offline after installation; no API key or AI model is required.
 
