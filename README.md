@@ -1,14 +1,29 @@
 
-<div align="center">
-  <img src="./logo.png" width="140" alt="ErrLens logo">
-</div>
 
+<div align="center">
+
+<img src="./logo.png" width="140" alt="ErrLens logo">
 
 # ErrLens
 
-[🇷🇺 Русский](README.md) · [🇬🇧 English](README.en.md)
+**Understand errors. Keep building.**
 
-[PyPI](https://pypi.org/project/errlens-cli/) · [GitHub](https://github.com/ErrLens/errlens-cli) · [Лицензия MIT](LICENSE)
+Понятные объяснения ошибок Python прямо в терминале.
+
+[![PyPI](https://img.shields.io/pypi/v/errlens-cli?style=flat-square&color=00b98b)](https://pypi.org/project/errlens-cli/)
+![Python](https://img.shields.io/badge/Python-3.11%2B-00b98b?style=flat-square)
+[![License](https://img.shields.io/badge/License-MIT-00b98b?style=flat-square)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-00b98b?style=flat-square)
+
+[Русский](README.md) · [English](README.en.md)
+
+</div>
+
+---
+
+## О проекте
+
+
 
 ErrLens - консольная утилита с открытым исходным кодом. Она запускает программу, показывает её вывод и добавляет объяснение, если распознаёт ошибку Python. Например, при `NameError` ErrLens подскажет, где искать опечатку и как проверить, было ли имя определено в нужной области видимости. Объяснения основаны на правилах и работают локально после установки. Интернет, ключ API и модель ИИ для анализа не нужны.
 
